@@ -1,0 +1,42 @@
+# Agent / Teamwork workspace artifacts (NEVER commit)
+.agents/
+
+# Compiled binaries & build outputs
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+coverage.txt
+
+# Encrypted vault & master key material (NEVER commit)
+vault.enc
+vault.key
+
+# Frontend dependencies & Vite build output
+web/node_modules/
+web/dist/
+
+# macOS / SwiftPM build artifacts
+.DS_Store
+macos/.build/
+macos/.swiftpm/
+*.app/
+
+# Python / Playwright E2E caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editor / OS / local env clutter
+.env
+.env.local
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
